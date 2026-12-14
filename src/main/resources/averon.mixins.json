@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.averon.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "LoadingOverlayMixin",
+    "ScreenStyleMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
